@@ -1,16 +1,18 @@
 # Use as a Scaffolding Tool
 
-This is a use case for developers - to use this repo as an in-house scaffolding tool.
+Use case for developers - use this repo as an in-house scaffolding tool.
 
-This means you would deploy a new copy of the CMS for each article or webpage you wanted to make.
+### Summary:
 
-You would build the CMS from source using Brunch, then upload the CMS to a local stage environment or network address.
+Developer: Build the CMS from source using Brunch, then upload the CMS to a local or stage environment URL.
 
-Your fellow team members/employees would use the uploaded CMS at the given URL to create their page or article.
+Someone else would use the uploaded CMS at the given URL to create their page or article and save it to zip.
 
-The page could then be saved to zip using the CMS, and the contents of those zips can be uploaded to a live server, or wherever you want the page to be publicly available.
+The contents of those zips can be uploaded to your live server, or wherever you want the page to be publicly available.
 
-In summary, follow the following steps:
+### Details
+
+Follow the following steps:
 
 1. Clone this repo locally, and run `npm install; bower update; vagrant up --provision;`
 
