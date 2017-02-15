@@ -2,6 +2,8 @@
 
 This is a content management system (CMS), in the form of a web app.
 
+The CMS is mobile first, responsive, HTML5, JS, lightweight, fast.
+
 You use the CMS in the browser, it works a lot like MS Word or similar:
 
     - just click on an area and start typing. 
@@ -11,6 +13,8 @@ You use the CMS in the browser, it works a lot like MS Word or similar:
 
 The CMS lets you build nice, newsy style webpages, and then save them to zip.
 You can even create translated versions of your pages.
+
+The pages built by the CMS have great support, for non-JS browsers, IE, mobile, etc, and should work nicely on almost any device.
 
 ## Requirements
 
