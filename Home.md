@@ -1,1 +1,59 @@
-Welcome to the Project wiki!
+## About this software
+
+This is a content management system (CMS), in the form of a web app.
+
+You use the CMS in the browser, it works a lot like MS Word or similar:
+
+    - just click on an area and start typing. 
+    - highlight text to edit the styling
+    - click on images and videos to replace with other files
+    - and so on.
+
+The CMS lets you build nice, newsy style webpages, and then save them to zip.
+You can even create translated versions of your pages.
+
+## Requirements
+
+- A web server with Apache and PHP
+
+#### Optional requirements
+
+- ImageMagick installed on the webserver
+
+## Installation:
+
+1. download the latest release: HERE
+
+2. Upload the contents of the zip to a folder on a PHP enabled webserver.
+
+3. That's it!
+
+Now just visit the URL where you uploaded it, and login with the password 'demo'.
+
+You can now start editing your page:
+
+Click on any text, image or video o the page, or click on the CMS Menu in the top-right. You can then start adding new sections to your page, editing the content, uploading images, videos, and so on.
+
+## Why Use it
+
+The difference between this and many other WYSIWYG editors:
+
+- focused on producing scalable, performant, news article style pages
+- only specific items within pre-defined templates can be changed 
+- prevents bad markup, prevents UX decisions being made by non-UX people
+- keeps the pages created by this CMS consistently styled and with great layouts
+
+## What can the CMS build?
+
+It builds performant static webpages, with very clean, semantic markup, and very good cross browser support.
+
+All pages built by the CMS feature:
+
+- responsive, mobile first, progressive enhancement
+- lightweight, minimalist CSS, easy to customise
+- great support for non-JS browsers like Opera Mini
+- great support for older browsers through shims and polyfills
+- very SEO friendly
+- cut the mustard technique
+- very small filesize, few network requests
+- uses `Chibi.js` as `$`, and `ScrollMonitor.js` for scroll events 
