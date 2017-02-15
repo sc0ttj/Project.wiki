@@ -34,7 +34,7 @@ If you would like to develop this CMS app further, or use it locally (on your lo
         bower update
         vagrant up --provision
 
-  - This will setup brunch and your local web server so you can view this project locally.
+  - This will setup brunch, and a VM with a PHP-enabled web server, so you can work on this project locally.
 
   - Then, run the following command to build the source to `www/`
 
