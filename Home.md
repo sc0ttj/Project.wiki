@@ -14,9 +14,9 @@ You use the CMS in the browser, it works a lot like MS Word or similar:
 The CMS lets you build nice, newsy style webpages, and then save them to zip.
 You can even create translated versions of your pages.
 
-The pages built by the CMS have great support, for non-JS browsers, IE, mobile, etc, and should work nicely on almost any device.
+The pages built by the CMS have great support for non-JS browsers, IE, mobile, etc, and should work nicely on almost any device.
 
-## Requirements
+## CMS Requirements
 
 - A web server with Apache and PHP
 
@@ -24,7 +24,7 @@ The pages built by the CMS have great support, for non-JS browsers, IE, mobile, 
 
 - ImageMagick installed on the webserver
 
-## Installation:
+## Installation of CMS:
 
 1. download the latest release: HERE
 
@@ -34,7 +34,7 @@ The pages built by the CMS have great support, for non-JS browsers, IE, mobile, 
 
 Now just visit the URL where you uploaded it, and login with the password 'demo'.
 
-You can now start editing your page:
+You can then start editing your page:
 
 Click on any text, image or video on the page, or on the CMS Menu in the top-right. Then start adding new sections to your page, editing content, uploading images, videos, etc.
 
