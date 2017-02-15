@@ -32,7 +32,7 @@ Now just visit the URL where you uploaded it, and login with the password 'demo'
 
 You can now start editing your page:
 
-Click on any text, image or video on the page, or click on the CMS Menu in the top-right. You can then start adding new sections to your page, editing the content, uploading images, videos, and so on.
+Click on any text, image or video on the page, or on the CMS Menu in the top-right. Then start adding new sections to your page, editing content, uploading images, videos, etc.
 
 ## Why Use it
 
