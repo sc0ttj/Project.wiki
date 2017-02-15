@@ -33,3 +33,12 @@ Doing it the 'scaffolding' way (building a new copy of the CMS for each page you
 3. The whole CMS package is tiny (less than 100k for each installation of it), and the only requirements are that you upload it to its own folder on a PHP enabled webserver.
 
 4. As a dev, you can sit back until the page is finished, then you simply check the finished page, then upload to live if its OK.
+
+## Easy creation of new pages
+
+By default this repo will take `src/_extras/home.php` and build it to `www/index.php`.
+
+Visit that file at `http://localhost:8080/index.php` to see an example of a very easy way to setup a new page deployment process, which includes a basic login system for each page created.
+
+Ad a dev, if you use the default PHP setup in this repo, you don't even need to create new pages for your team, they can just do it themselves.
+
