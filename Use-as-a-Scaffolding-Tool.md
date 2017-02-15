@@ -32,7 +32,7 @@ Doing it the 'scaffolding' way (building a new copy of the CMS for each page you
 
 2. Uploading multiple instances of the CMS to multiple URLs is by far the easiest way to organise making lots of pages at the same time using this software.
 
-3. The whole CMS package is tiny (less than 100k for each installation of it), and the only requirements are that you upload it to its own folder on a PHP enabled webserver.
+3. The whole CMS package is tiny (around 150k for each installation of it), and the only requirements are that you upload it to its own folder on a PHP enabled webserver.
 
 4. As a dev, you can sit back until the page is finished, then you simply check the finished page, then upload to live if its OK.
 
