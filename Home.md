@@ -39,6 +39,7 @@ Click on any text, image or video on the page, or on the CMS Menu in the top-rig
 The difference between this and many other WYSIWYG editors:
 
 - focused on producing scalable, performant, news article style pages
+- tries to be mobile first: the editor itself is very lightweight
 - only specific items within pre-defined templates can be changed 
 - prevents bad markup, prevents UX decisions being made by non-UX people
 - keeps the pages created by this CMS consistently styled and with great layouts
