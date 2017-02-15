@@ -57,4 +57,6 @@ All pages built by the CMS feature:
 - very SEO friendly
 - cut the mustard technique
 - very small filesize, few network requests
-- uses `Chibi.js` as `$`, and `ScrollMonitor.js` for scroll events 
+- uses `Chibi.js` as jQuery like `$` 
+- uses `ScrollMonitor.js` for scroll events 
+- uses Pym.js for responsive Iframe and postMessage handling
