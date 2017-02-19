@@ -2,6 +2,8 @@
 
 All commands below should be run in the root dir of this repo (where `package.json` is).
 
+They compile the source files in `src/` into the output dir.
+
 ### Bunch build commands, overview:
 
 - `brunch b`: build the source without tests included
@@ -19,5 +21,6 @@ All commands below should be run in the root dir of this repo (where `package.js
 - `npm test`:   see tests in the console or terminal (uses phantomjs) 
 - `npm start`:  re-run tests in the browser console window when source files change
 
-### Also added `.travis.yml` file:
-- not yet ready, needs an Apache with PHP setup added
+### Notes
+
+- the contents of `src/` will compile to `www/demo`, with some custom changes during build time. See `brunch-config.js` to see what happens at build time.
