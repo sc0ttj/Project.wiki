@@ -1,6 +1,6 @@
 # COMMANDS:
 
-All the commands below assume you are in the root directory of this repo (where `package.json` is).
+All commands below should be run in the root dir of this repo (where `package.json` is).
 
 ### Bunch build commands, overview:
 
