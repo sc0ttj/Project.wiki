@@ -22,4 +22,4 @@ The pages built by the CMS (the ones that get bundled into a .tar.gz) should hav
 - Chrome 55 (Android 6)
 - iPhone 4 (Safari and Google Browser)
 
-It did not work well in Firefox (deleting stuff `contenteditable` is buggy) or on the iPhone 4 (some menu buttons didn't work, couldn't test further)
+It did not work well in Firefox (deleting stuff with `contenteditable` is buggy) or on the iPhone 4 (some menu buttons didn't work, couldn't test further)
