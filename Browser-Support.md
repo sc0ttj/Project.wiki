@@ -13,3 +13,13 @@ The pages built by the CMS (the ones that get bundled into a .tar.gz) should hav
 - be responsive to any screen size
 - need only HTML4 and CSS2 for the core experience
 - progressive enhancement when HTML5 and JavaScript are supported
+
+## So far the CMS has been tested in:
+
+- Chrome 54 (Ubuntu Linux and MacOS El Capitan)
+- Firefox 51.01 (Ubuntu Linux)
+- Safari (MacOS El Capitan)
+- Chrome 55 (Android 6)
+- iPhone 4 (Safari and Google Browser)
+
+It did not work well in Firefox (deleting stuff `contenteditable` is buggy) or on the iPhone 4 (some menu buttons didn't work, couldn't test further)
