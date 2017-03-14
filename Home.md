@@ -22,7 +22,7 @@ The pages built by the CMS have great support for non-JS browsers, IE, mobile, e
 
 #### Optional requirements
 
-- ImageMagick installed on the webserver
+- PHP-GD and ImageMagick installed on the webserver
 
 ## Installation of CMS:
 
