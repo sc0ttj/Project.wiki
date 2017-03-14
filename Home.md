@@ -18,7 +18,7 @@ The pages built by the CMS have great support for non-JS browsers, IE, mobile, e
 
 ## CMS Requirements
 
-- A web server with Apache and PHP
+- A web server with Apache 2 and PHP 5.5 or newer
 
 #### Optional requirements
 
