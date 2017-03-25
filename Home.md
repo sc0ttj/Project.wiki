@@ -26,7 +26,7 @@ The pages built by the CMS have great support for non-JS browsers, IE, mobile, e
 
 ## Installation of CMS:
 
-1. download the latest release: HERE
+1. download the latest release: [HERE](https://github.com/sc0ttj/Project/releases/tag/v0.9)
 
 2. Upload the contents of the zip to a folder on a PHP enabled webserver.
 
