@@ -15,6 +15,7 @@ To do this, create your page using the CMS as usual. When finished, you should t
 
 4. Add the new folder to the `gh-pages` branch, commit and push
 
-Your page will then be available to view online at http://user.github.io/repo/your-page/
+Your page will then be available to view online at `http://user.github.io/repo/your-page/`
 
-:)
+The following example article has been created using the CMS, and published using the methods above:
+  - https://sc0ttj.github.io/Project/trump-story/
