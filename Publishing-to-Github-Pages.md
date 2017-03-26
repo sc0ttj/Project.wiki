@@ -1,7 +1,5 @@
 # Publish to Github Pages
 
-_**Requirements: Create your own fork of this repo!**_
-
 When you have finished creating a page using the CMS, the easiest way to publish it is to use Github Pages.
 
 To do this, create your page using the CMS as usual. When finished, you should then:
@@ -13,6 +11,10 @@ To do this, create your page using the CMS as usual. When finished, you should t
     - put the zip contents in `www/`, so you have `www/my-new-page/`, etc
 
 3. Create Github Pages branch:
-    - at the command line, checkout a new, empty branch called `gh-pages`
+    - at the command line, checkout a new, empty branch called `gh-pages` (NOTE: this can be in any repo you wish to host your pages, not only a clone or fork of this repo)
 
 4. Add the new folder to the `gh-pages` branch, commit and push
+
+Your page will then be available to view online at http://user.github.io/repo/your-page/
+
+:)
