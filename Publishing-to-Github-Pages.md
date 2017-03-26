@@ -2,7 +2,9 @@
 
 _**Requirements: Create your own fork of this repo!**_
 
-When you have finished creating a page using the CMS, the easiest way to publish it is to:
+When you have finished creating a page using the CMS, the easiest way to publish it is to use Github Pages.
+
+To do this, create your page using the CMS as usual. When finished, you should then:
 
 1. Save to zip:
     - using the CMS menu, download your page as a zip, for example `my-new-page.tar.gz`
