@@ -1,8 +1,8 @@
 # Publish to Github Pages
 
-When you have finished creating a page using the CMS, the easiest way to publish it is to use Github Pages.
-
 NOTE: This requires you have a github account and know how to use `git`.
+
+When you have finished creating a page using the CMS, the easiest way to publish it is to use Github Pages.
 
 To do this, create your page using the CMS as usual. When finished, you should then:
 
