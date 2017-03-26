@@ -24,3 +24,11 @@ Your page will then be available to view online at `http://user.github.io/repo/y
 The following example article has been created using the CMS, and published using the methods above:
   
 https://sc0ttj.github.io/Project/trump-story/
+
+## Other services
+
+You could also use static-site hosting services like [Netlify](https://www.netlify.com/) - which will host static pages for free, and even gives you free SSL, if you setup your domain in your [Netlify](https://www.netlify.com/) account.
+
+Here is the same example trump story hosted on Netlify:
+
+http://example-trump-story.netlify.com/
