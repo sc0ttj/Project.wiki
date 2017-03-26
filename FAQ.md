@@ -8,7 +8,7 @@ You use it in the browser, similar to other WYSIWYG get editors, and services li
 
 ## How do I get it?
 
-You can download the release HERE. 
+You can download the release [HERE](https://github.com/sc0ttj/Project/releases/tag/v1.1). 
 
 ## Where do I install it?
 
