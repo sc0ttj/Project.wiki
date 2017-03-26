@@ -11,6 +11,6 @@ The easiest way to publish the CMS-created pages is to:
     - put the zip contents in `www/`, so you have `www/my-new-page/`, etc
 
 3. Create Github Pages branch:
-    - checkout a `gh-pages` branch in the command line
+    - at the command line, checkout a new, empty branch called `gh-pages`
 
-4. Add new folder to github branch, commit and push
+4. Add the new folder to the `gh-pages` branch, commit and push
