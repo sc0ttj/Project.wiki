@@ -1,4 +1,4 @@
-#How To Build From Source
+# How To Build From Source
 
 If you would like to develop this CMS app further, or use it locally (on your local PC, stage env or network) as a scaffolding tool, then read below:
 
