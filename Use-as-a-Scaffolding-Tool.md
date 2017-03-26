@@ -24,7 +24,7 @@ Follow the following steps:
 
 5. Finally, upload the zip contents to your live website, such as `http://mysite.com/my-page/`
 
-##The benefits
+### The benefits
 
 Doing it the 'scaffolding' way (building a new copy of the CMS for each page you create) has a couple of benefits:
 
