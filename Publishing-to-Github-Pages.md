@@ -2,7 +2,7 @@
 
 _**Requirements: Create your own fork of this repo!**_
 
-The easiest way to publish the CMS-created pages is to:
+When you have finished creating a page using the CMS, the easiest way to publish it is to:
 
 1. Save to zip:
     - using the CMS menu, download your page as a zip, for example `my-new-page.tar.gz`
