@@ -17,5 +17,8 @@ To do this, create your page using the CMS as usual. When finished, you should t
 
 Your page will then be available to view online at `http://user.github.io/repo/your-page/`
 
+## Examples
+  
 The following example article has been created using the CMS, and published using the methods above:
-  - https://sc0ttj.github.io/Project/trump-story/
+  
+https://sc0ttj.github.io/Project/trump-story/
