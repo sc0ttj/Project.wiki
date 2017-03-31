@@ -14,7 +14,7 @@ You use the CMS in the browser, it works a lot like MS Word or similar:
 The CMS lets you build nice, newsy style webpages, and then save them to zip.
 You can even create translated versions of your pages.
 
-The pages built by the CMS have great support for non-JS browsers, IE, mobile, etc, and should work nicely on almost any device.
+The pages built by the CMS have good support for non-JS browsers, mobile, etc, and should work nicely on almost any device.
 
 ## CMS Requirements
 
@@ -50,7 +50,7 @@ The difference between this and many other WYSIWYG editors:
 
 ## What can the CMS build?
 
-It builds performant static webpages, with very clean, semantic markup, and very good cross browser support.
+It builds performant static webpages, with very clean, semantic markup, and decent cross-browser support.
 
 All pages built by the CMS feature:
 
@@ -63,4 +63,5 @@ All pages built by the CMS feature:
 - very small filesize, few network requests
 - uses `Chibi.js` as jQuery like `$` 
 - uses `ScrollMonitor.js` for scroll events 
-- uses Pym.js for responsive Iframe and postMessage handling
+
+NOTE: Currently (as of v1.1.1) the pages built by the CMS have lots of issues in IE9, are unusable in IE8, and have a few issues in FF.
