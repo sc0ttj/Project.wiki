@@ -12,6 +12,8 @@ If you would like to develop this CMS app further, or use it locally (on your lo
 
 * Look in `brunch-config.js to see the build settings.
 
+Also see https://github.com/sc0ttj/Project/issues/34
+
 --------------------------------------------------------
 
 ### Installation: you only need to do this once!
