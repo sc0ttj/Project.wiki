@@ -6,7 +6,7 @@ The CMS uses `contenteditable` which is buggy and weird, and is supported differ
 
 ## The Pages Built by the CMS:
 
-**Should work on any browser.**
+**Should work on any browser. But doesn't.. Firefox and IE have issues.. See Issues page**
 
 The pages built by the CMS (the ones that get bundled into a .tar.gz) should have good browser support as the templates included should: 
 
