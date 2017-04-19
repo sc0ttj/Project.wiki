@@ -92,7 +92,7 @@ Also see https://github.com/sc0ttj/Project/issues/34
   You can see the tests in the console window of your browser.
   Tests are re-run automatically each time you update any files in `/src` and save, or manually refresh the page.
 
-  NOTE: The CMS will not use localStorage if `npm test` is running. 
+  NOTE: The CMS will not use localStorage if `npm start` is running, or `npm test` was run. 
   This gives the tests a fresh page to work on.
 
   
