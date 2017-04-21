@@ -9,8 +9,7 @@ To do this, create your page using the CMS as usual. When finished, you should t
 1. Save to zip:
     - using the CMS menu, download your page as a zip, for example `my-new-page.tar.gz`
 
-2. Add to `www/`:
-    - put the zip contents in `www/`, so you have `www/my-new-page/`, etc
+2. Put the zip contents in a folder in your repo directory, so you have `./my-new-page/`, etc
 
 3. Create Github Pages branch:
     - at the command line, checkout a new, empty branch called `gh-pages` (NOTE: this can be in any repo you wish to host your pages, not only a clone or fork of this repo)
