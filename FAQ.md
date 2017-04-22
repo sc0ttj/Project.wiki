@@ -28,4 +28,4 @@ Choose 'Save' from the CMS menu to save your page to a `my-page-name.tar.gz` fil
 
 ## What do I do with the CMS-created zip file of my page?
 
-Upload it to any place web-server you like, or use Github Pages to publish them online.
+Upload it to any place you like, or use Github Pages to publish them online.
