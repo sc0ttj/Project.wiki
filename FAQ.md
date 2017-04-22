@@ -4,7 +4,7 @@ A browser-based CMS for producing news article style webpages.
 
 ## How do I use it?
 
-You use it in the browser, similar to other WYSIWYG get editors, and services like http://shorthand.com
+You use it in the browser, similar to other WYSIWYG editors, and services like http://shorthand.com
 
 ## How do I get it?
 
