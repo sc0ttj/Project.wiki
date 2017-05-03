@@ -25,7 +25,7 @@ Make a CommonJS module, that uses `module.exports` to export a function or objec
 
 This file will load the interface through which users edit your template contents.  
 
-See `file_manager.js` for a really simple example of loading a CMS modal, and  
+See `file_manager.js` for a really simple example of a CMS module, and also   
 `image_manager.js` for an example that includes uploading files to the PHP backend.
 
 #### 3. Include your new CMS module in `src/cms/js/cms.js`:
