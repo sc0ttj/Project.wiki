@@ -15,8 +15,9 @@ then you will need to tell the CMS how to make it editable.
 How you implement new CMS features is up to you, but it will likely involve the following steps:  
 
 #### 1. Add a new element or property to the `CMS config`:
-Add a new HTML element or class name to the list of editable items, or create a new property such as  
+Add an HTML element or class name to the list of editable items, or create a new property:  
 ```
+  },
   /* select chart elements on the page */
   chartSelector : ".chart, .google-chart",
 },
