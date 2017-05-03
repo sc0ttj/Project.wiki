@@ -13,7 +13,7 @@ See the CMS config to see which elements are made editable by default.
 
 Example: **`src/app/templates/_image-gallery.tmpl`** (note the leading underscore is required)
 ```html
-<div class="image-gallery" data-name="image-gallery">  <-- encase your template in a container
+<div class="image-gallery" data-name="image-gallery">  <-- encase in a container
   <h1>{{gallery.heading}}</h1>
   <div class="cms-editable-region">  <-- makes child elements editable as a group
     <picture>
