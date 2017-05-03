@@ -50,11 +50,14 @@ module.exports = {
 
   // load the popup 'Chart Editor' modal
   loadUI: function () { 
+    // setup the editor popup
     cms.modal.create({
       title: 'Chart Editor',
       contents: self.HTML
     });
-    // modal loaded, add event handlers
+    // load the editor popup
+    cms.modal.show();
+    // modal popup loaded, add event handlers
     self.addEvents();
   },
 
