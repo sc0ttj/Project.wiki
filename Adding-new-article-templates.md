@@ -50,8 +50,30 @@ You will also need to edit `src/app/css/app.scss`, and include the new file like
 ```
 
 #### 4. If the template needs JavaScript, add it to `src/app/js/app.js`: 
-Simply add another method to the main object in `src/app/js/app.js`, and optionally call it in  
-the first method of the file, `app.init()`, or in `app.reload()`.
+Simply add another method to the main object in `src/app/js/app.js`: 
+**End of `src/app/js/app.js`:**
+```javascript
+  }, // end of previous template object
+  myTemplate:  {
+    init: function () {
+      // do stuff to your template.. a basic jQuery replacement 
+      // called ChibiJS is available as $
+    },
+  },
+};
+```
+Then, optionally, call it in the first method of the file, `app.init()`, or in `app.reload()`:
+
+**The `init()` function of `src/app/js/app.js`**
+```javascript
+    init: function() {
+      ...
+      ...
+      this.video.init();
+      this.myTemplate.init(); // our new template
+    }
+  },
+```
 
 #### 5. Add the template to the list in the `CMS config`.  
 See `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
