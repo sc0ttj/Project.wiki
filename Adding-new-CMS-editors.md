@@ -5,12 +5,14 @@ Clicking images will load the **Image Editor**, clicking videos shows the **Vide
 
 However, other media items like maps, `<canvas>`, `<svg>`, etc, are not yet editable by the CMS.  
 
+These settings are defined in the main CMS config.  
+
 If you create a template that contains a new kind of media item (map, chart, `<audio>`),  
 then you may need to tell the CMS how to make it editable.  
 
 The first option is simply adding a new HTML element or class name to the `editableItems` list in the CMS config; This will apply `contenteditable` to the item when the CMS loads.
 
-These settings are defined in the main CMS config. For simple items, like text elements, this will work fine.  
+For simple items, like text elements, this will work fine.  
 
 However, for media elements and complex items like Google maps, a custom editor will be required.
 
