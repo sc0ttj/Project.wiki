@@ -84,7 +84,8 @@ then add your new module too in the same way.
 Either add your CSS to the `main.scss` file, or create a partial file called `_module-name.scss`  
 (with a leading underscore). then include it in the `main.scss` file like so:  
 ```scss
-@import 'module-name';```
+@import 'module-name';
+```
 
 #### 5. Update other modules to play nice (if needed). This might include:
 * `src/cms/js/modules/ui-editor.js`, to add a menu button for the new editor
