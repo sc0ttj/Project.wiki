@@ -29,7 +29,7 @@ Add an HTML element or class name to the list of editable items, or create a new
 #### 2. Add a new CMS JavaScript module in `src/cms/js/modules/`:
 Make a CommonJS module, that uses `module.exports` to export a function or object.  
 
-This file will load the interface through which users edit your template contents.  
+This file will load the interface through which users edit the template contents.  
 
 Here is a very minimal example:
 ```javascript
