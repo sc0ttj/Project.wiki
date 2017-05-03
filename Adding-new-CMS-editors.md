@@ -39,7 +39,7 @@ module.exports = {
     // make self refer to this module
     self = this; 
     // make charts load the editor when clicked
-    $(cms.config.chartSelector).on('click', this.loadUI);
+    $(cms.config.chartSelector).on('click', self.loadUI);
   }, 
   // contents of our popup modal (the interface for editing the charts)
   HTML: '<div> ... </div>',
@@ -47,13 +47,18 @@ module.exports = {
   loadUI: function () { 
     cms.modal.create({
       title: 'Chart Editor',
-      content: this.HTML
+      content: self.HTML
     });
   },
   // modal loaded, add event handlers
   addEvents: function () { 
-    /* add event handlers for modal UI here */
+    // add event handlers for modal UI here
+    $('.chart-editor-save-btn').on('click', self.myFunc);
   },
+  myfunc: function () { 
+    /* do stuff */
+  },
+  // more funcs here...
 };
 ```
 See `file_manager.js` for a really simple example of a CMS module, and also   
