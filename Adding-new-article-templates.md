@@ -80,9 +80,11 @@ Give it the same name as your template, plus a .png extension. For example, if y
 called `_image-gallery.tmpl`, the preview image should be called `_image-gallery.tmpl.png`  
   
 #### 6. Add the template to the list in the `CMS config`.  
-The CMS still won't make the new template until it is added to the CMS config.  
+The CMS still won't use the template until it is added to the CMS config.  
 Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
-  
+
+
+#### DONE :)  
 ---  
   
 ## Also see 'Adding new CMS editors'  
