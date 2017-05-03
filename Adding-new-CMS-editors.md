@@ -40,7 +40,9 @@ Either add your CSS to the main `cms.scss` file, or create a partial file called
 (with a leading underscore). then include it in the main `cms.scss`file like so:  
 `@import 'module-name';`
 
-#### 5. You may need to edit other modules to play nice with you new template. This includes:
-* updating `src/cms/js/modules/page-editor.js` to allow better inline editing of your template
-* updating `src/cms/js/modules/export-manager.js` to clean up HTML
-* updating `src/cms/js/modules/vocab-editor.js` to include your template in translations
+#### 5. You might want to edit other modules to play nice with you new template editor. This includes:
+* `src/cms/js/modules/ui-editor.js`, to add a menu button for the new editor
+* `src/cms/js/modules/page-editor.js`, to allow better integrate with the inline page editing
+* `src/cms/js/modules/export-manager.js`, to clean up HTML if needed
+* `src/cms/js/modules/vocab-editor.js`, to include your template in the generated translation files
+* `src/cms/js/modules/translation-manager.js`, to make sure your templates end up translated OK
