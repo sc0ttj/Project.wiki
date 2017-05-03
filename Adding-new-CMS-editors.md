@@ -41,7 +41,7 @@ Either add your CSS to the main `cms.scss` file, or create a partial file called
 
 #### 5. Update other modules to play nice (if needed). This might include:
 * `src/cms/js/modules/ui-editor.js`, to add a menu button for the new editor
-* `src/cms/js/modules/page-editor.js`, to allow better integrate with the inline page editing
+* `src/cms/js/modules/page-editor.js`, to better integrate with the inline page editing
 * `src/cms/js/modules/export-manager.js`, to clean up HTML if needed
 * `src/cms/js/modules/vocab-editor.js`, to include your template in translation files
 * `src/cms/js/modules/translation-manager.js`, to make sure your templates get translated
