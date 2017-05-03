@@ -31,6 +31,20 @@ Make a CommonJS module, that uses `module.exports` to export a function or objec
 
 This file will load the interface through which users edit your template contents.  
 
+Here is a very minimal example:
+```javascript
+var self;
+module.exports = {
+  // register a persistent 'self' var, then make charts load the editor when clicked
+  init:      function () { self = this; $(cms.config.chartSelector).on('click', this.loadUI); }, 
+  //  contents of our popup modal (the interface for editing the charts)
+  HTML:      '<div> ... </div>',
+  // load the popup 'Chart Editor' modal
+  loadUI:    function () { cms.modal.create({title: 'Chart Editor', content: this.HTML}); },
+  // modal loaded, add event handlers
+  addEvents: function () { /* add event handlers for modal UI here */ },
+};
+```
 See `file_manager.js` for a really simple example of a CMS module, and also   
 `image_manager.js` for an example that includes uploading files to the PHP backend.
 
