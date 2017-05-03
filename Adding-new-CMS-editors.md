@@ -49,8 +49,9 @@ module.exports = {
       title: 'Chart Editor',
       content: self.HTML
     });
+    // modal loaded, add event handlers
+    self.addEvents();
   },
-  // modal loaded, add event handlers
   addEvents: function () { 
     // add event handlers for modal UI here
     $('.chart-editor-save-btn').on('click', self.myFunc);
