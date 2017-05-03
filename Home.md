@@ -64,4 +64,4 @@ All pages built by the CMS feature:
 - uses `Chibi.js` as jQuery like `$` 
 - uses `ScrollMonitor.js` for scroll events 
 
-NOTE: Currently (as of v1.1.1) the pages built by the CMS have lots of issues in IE9, are unusable in IE8, and have a few issues in FF.
+NOTE: Currently the pages built by the CMS have lots of issues in IE9, are unusable in IE8, and have a few video issues in FF.
