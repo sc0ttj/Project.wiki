@@ -27,7 +27,7 @@ CSS files in dynamically after page load.
 * If the users browser is a modern, decent one (IE9 and later) it will get  
 the `.html5` class added to `<body>`, which enables additional styles. 
 * Look in `src/app/css/_animations.scss` for an example on how to do this  
-(you basically wrap your CSS in a `.html` class:
+(you basically wrap your CSS in a `.html5` class):
 ```scss
 .html5 {
   .only-for-modern-browsers { 
