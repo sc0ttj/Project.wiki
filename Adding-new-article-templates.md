@@ -33,7 +33,7 @@ Example: **`_image-gallery.tmpl`** (note the leading underscore is required)
 
 ```json
 module.exports = {
-  #/* other stuff... */
+  ... other stuff .. 
   "gallery": {
     "heading":  "Example Image Gallery Heading",
     "paraText": "This is an example image description.",
