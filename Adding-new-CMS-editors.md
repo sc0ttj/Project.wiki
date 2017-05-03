@@ -32,7 +32,7 @@ See `file_manager.js` for a really simple example of loading a CMS modal, and
 #### 3. Update the main CMS file, `src/cms/js/cms.js`, to include your new editor:
 You will need the CMS to `require` your module, then to load its `init()` method.  
 
-Look in `src/cms/js/cms,js` for examples of how the other modules are loaded using `require()`,  
+Look in `src/cms/js/cms.js` for examples of how the other modules are loaded using `require()`,  
 then and add your new module too in the same way.
 
 #### 4. Add any CSS your JavaScript module needs in `src/cms/css/cms.scss`:
