@@ -35,6 +35,7 @@ Example: **`_image-gallery.tmpl`** (note the leading underscore is required)
 module.exports = {
   ...
   ...
+  },
   "gallery": {
     "heading":  "Example Image Gallery Heading",
     "paraText": "This is an example image description.",
