@@ -50,8 +50,9 @@ You will also need to edit `src/app/css/app.scss`, and include the new file like
 ```
 
 #### 4. If the template needs JavaScript, add it to `src/app/js/app.js`: 
-Simply add another method to the main object in `src/app/js/app.js`: 
-**End of `src/app/js/app.js`:**
+Simply add another method to the main object in `src/app/js/app.js`:  
+
+**The end of `src/app/js/app.js`:**
 ```javascript
   }, // end of previous template object
   myTemplate:  {
