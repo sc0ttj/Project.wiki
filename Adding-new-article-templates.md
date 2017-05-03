@@ -40,9 +40,9 @@ module.exports = {
   },
 };
 ```
-#### 3. Add the CSS file for that template (`_my-new-template.scss`) to `src/app/css/`.
+#### 3. Add the CSS file for the template to `src/app/css/_my-template.scss`.
 You will also need to edit `src/app/css/app.scss`, and include the new file like so:  
-`@import 'my-new-template';`
+`@import 'my-template';`
 
 #### 4. If the template needs JavaScript, add it to `src/app/js/app.js`: 
 Simply add another method to the main object in `src/app/js/app.js`, and optionally call it in  
