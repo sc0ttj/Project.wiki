@@ -32,7 +32,7 @@ See `file_manager.js` for a really simple example of a CMS module, and also
 You will need the CMS to `require` your module, then to load its `init()` method.  
 
 Look in `src/cms/js/cms.js` for examples of how the other modules are loaded using `require()`,  
-then and add your new module too in the same way.
+then add your new module too in the same way.
 
 #### 4. Add any CSS your JavaScript module needs in `src/cms/css/main.scss`:
 Either add your CSS to the main `cms.scss` file, or create a partial file called `_module-name.scss`  
