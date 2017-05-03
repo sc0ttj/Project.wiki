@@ -31,9 +31,9 @@ Example: **`_image-gallery.tmpl`** (note the leading underscore is required)
 ```
 #### 2. Add some example text data for the template to `src/app/js/page_config.json`:  
 
-```json
+```javascript
 module.exports = {
-  ... other stuff .. 
+  // other stuff..
   "gallery": {
     "heading":  "Example Image Gallery Heading",
     "paraText": "This is an example image description.",
