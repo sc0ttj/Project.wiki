@@ -18,7 +18,7 @@ How you implement new CMS features is up to you, but it will likely involve the 
 Add an HTML element or class name to the list of editable items, or create a new property:  
 ```
   /* select chart elements on the page */
-  chartSelector : ".chart, .google-chart",
+  chartSelector : ".chart, .my-charts",
 ```
 #### 2. Add a new CMS JavaScript module in `src/cms/js/modules/`:
 Make a CommonJS module, that uses `module.exports` to export a function or object.  
