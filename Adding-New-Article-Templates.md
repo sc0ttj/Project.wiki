@@ -15,7 +15,7 @@ Example: **`src/app/templates/_image-gallery.tmpl`** (note the leading underscor
 ```html
 <div class="image-gallery" data-name="image-gallery">  <!-- encase in a container -->
   <h1>{{gallery.heading}}</h1>
-  <div class="cms-editable-region">
+  <div>
     <picture>
       <img data-name="Default, 800x600" src="images/placeholder/800x600.png" alt="" />
     </picture>
