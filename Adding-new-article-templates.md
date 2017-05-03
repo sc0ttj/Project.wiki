@@ -67,7 +67,7 @@ Then, optionally, call it in the first method of the file, `app.init()`, or in `
 
 **The `init()` function of `src/app/js/app.js`**
 ```javascript
-    init: function() {
+  init: function() {
       ...
       ...
       this.video.init();
