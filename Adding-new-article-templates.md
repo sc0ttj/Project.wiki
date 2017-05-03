@@ -1,3 +1,5 @@
+## Intro
+
 Templates are `.tmpl` files that contain HTML and `mustache` variables.  
 
 - At build time, the templates are combined with JSON data to make proper HTML.  
