@@ -1,18 +1,18 @@
 ## The source files
 
-The default article styles are in 
+The article stylesheets are in 
 * `src/app/css/`
 * `src/app/vendor/`.  
 
 ### Vendor CSS
 
 * The vendor CSS uses Normalize.css, and then Skeleton.css on top.  
-* These provides the basic typography, spacing, and so on.
+* These provide the basic typography, spacing, and so on.
 
 ### Article CSS
 
 * The main article styles are in `src/app/css/app.scss`.  
-* This `app.scss` file includes the partials in the same dir, which  
+* This `app.scss` file imports the partials in the same dir, which  
 begin with _  and are combined into the final `app.css` at build time.
 * Many of the CSS partials are related to templates in `/src/app/templates/`
 
@@ -21,3 +21,9 @@ begin with _  and are combined into the final `app.css` at build time.
 * The articles load the vendor CSS first, then `app.css` on top.  
 * You can use the `loadCSS()` method in `src/app/js/app.js` to load  
 CSS files in dynamically after page load.
+
+## cutsTheMustard
+
+* If the users browser is a modern, decent one (IE9 and later) it will get  
+the `.html5` class added, which enables additional styles. 
+* Look in `src/app/css/_animations.scss` for an example.
