@@ -29,7 +29,7 @@ This file will load the interface through which users edit your template content
 See `file_manager.js` for a really simple example of loading a CMS modal, and  
 `image_manager.js` for an example that includes uploading files to the PHP backend.
 
-#### 3. Update the main CMS file, `src/cms/js/cms.js`, to include your new editor:
+#### 3. Include your new CMS module in `src/cms/js/cms.js`:
 You will need the CMS to `require` your module, then to load its `init()` method.  
 
 Look in `src/cms/js/cms.js` for examples of how the other modules are loaded using `require()`,  
