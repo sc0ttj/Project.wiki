@@ -29,7 +29,7 @@ Example: **`src/app/templates/_image-gallery.tmpl`** (note the leading underscor
 ```
 #### 2. Update the article JSON file, to contain the desired text content for the template.  
 
-Example: **`src/app/js/page_config.json`**
+Edit **`src/app/js/page_config.json`**
 ```
 module.exports = {
   ...
