@@ -9,9 +9,9 @@ See the CMS config to see which elements are made editable by default.
 
 ## To add a new template, follow these steps:
 
-#### 1. Add the `*.tmpl` template file to `src/app/templates/` 
+#### 1. Add the template file to `src/app/templates/` 
 
-Example: **`src/app/templates/_image-gallery.tmpl`** (note the leading underscore is required)
+Example: **`_image-gallery.tmpl`** (note the leading underscore is required)
 ```html
 <div class="image-gallery" data-name="image-gallery">  <!-- encase in a container -->
   <h1>{{gallery.heading}}</h1>
@@ -27,9 +27,8 @@ Example: **`src/app/templates/_image-gallery.tmpl`** (note the leading underscor
   </div>
 </div>
 ```
-#### 2. Update the article JSON file, to contain the desired text content for the template.  
+#### 2. Add some example text data for the template to `src/app/js/page_config.json`:  
 
-Edit **`src/app/js/page_config.json`**
 ```
 module.exports = {
   ...
@@ -48,7 +47,7 @@ You will also need to edit `src/app/css/app.scss`, and include the new file like
 Simply add another method to the main object in `src/app/js/app.js`, and optionally call it in  
 the first method of the file, `app.init()`.
 
-#### 5. Add the template to the list of templates in the CMS config.  
+#### 5. Add the template to the list in the `CMS config`.  
 See `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
 
 
