@@ -46,7 +46,7 @@ module.exports = {
 Simply add another method to the main object in `src/app/js/app.js`, and optionally call it in  
 the first method of the file, `app.init()`.
 
-#### 5. Add the template the to list of templates in the CMS config.  
+#### 5. Add the template to the list of templates in the CMS config.  
 See `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
 
 ---
