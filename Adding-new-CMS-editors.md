@@ -52,7 +52,7 @@ module.exports = {
   loadUI: function () { 
     cms.modal.create({
       title: 'Chart Editor',
-      content: self.HTML
+      contents: self.HTML
     });
     // modal loaded, add event handlers
     self.addEvents();
