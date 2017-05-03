@@ -81,8 +81,8 @@ Look in `src/cms/js/cms.js` for examples of how the other modules are loaded usi
 then add your new module too in the same way.
 
 #### 4. Add any CSS your JavaScript module needs in `src/cms/css/main.scss`:
-Either add your CSS to the main `cms.scss` file, or create a partial file called `_module-name.scss`  
-(with a leading underscore). then include it in the main `cms.scss`file like so:  
+Either add your CSS to the `main.scss` file, or create a partial file called `_module-name.scss`  
+(with a leading underscore). then include it in the `main.scss` file like so:  
 `@import 'module-name';`
 
 #### 5. Update other modules to play nice (if needed). This might include:
