@@ -61,8 +61,8 @@ called `_image-gallery.tmpl`, the preview image should be called `_image-gallery
   
 ## Adding new CMS Editors for your templates
 
-The CMS will load various popup editors, depending on which elements are clicked. Clicking images  
-will load the **Image Editor**, clicking videos shows the **Video Editor** and so on.
+The CMS will load various popup editors, depending on which elements are clicked.  
+Clicking images will load the **Image Editor**, clicking videos shows the **Video Editor** and so on.
 
 These settings are defined in the main CMS config.  
 
