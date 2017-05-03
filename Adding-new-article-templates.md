@@ -45,7 +45,7 @@ You will also need to edit `src/app/css/app.scss`, and include the new file like
 
 #### 4. If the template needs JavaScript, add it to `src/app/js/app.js`: 
 Simply add another method to the main object in `src/app/js/app.js`, and optionally call it in  
-the first method of the file, `app.init()`.
+the first method of the file, `app.init()`, or in `app.reload()`.
 
 #### 5. Add the template to the list in the `CMS config`.  
 See `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
