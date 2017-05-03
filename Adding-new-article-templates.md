@@ -76,6 +76,8 @@ Then, optionally, call it in the first method of the file, `app.init()`, or in `
   },
 ```
 
+See `app.js` for more complex examples which use `ScrollMonitor` to handle scroll-based animations.
+
 #### 5. Add a preview image of the template to `/src/app/templates/previews/`  
 Give it the same name as your template, plus a .png extension. For example, if your template is  
 called `_image-gallery.tmpl`, the preview image should be called `_image-gallery.tmpl.png`  
