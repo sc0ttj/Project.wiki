@@ -36,6 +36,7 @@ module.exports = {
   ...
   ...
   },
+  // my new template data below
   "gallery": {
     "heading":  "Example Image Gallery Heading",
     "paraText": "This is an example image description.",
