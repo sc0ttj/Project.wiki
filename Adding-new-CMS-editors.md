@@ -46,7 +46,7 @@ module.exports = {
   }, 
 
   // contents of our popup modal (the interface for editing the charts)
-  HTML: '<div> ... </div>',
+  HTML: '<div> ... <button class="chart-save-btn"></button></div>',
 
   // load the popup 'Chart Editor' modal
   loadUI: function () { 
@@ -60,7 +60,7 @@ module.exports = {
 
   addEvents: function () { 
     // add event handlers for modal UI here
-    $('.chart-editor-save-btn').on('click', self.myFunc);
+    $('.chart-save-btn').on('click', self.myFunc);
   },
 
   myfunc: function () { 
