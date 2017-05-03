@@ -51,6 +51,10 @@ the first method of the file, `app.init()`.
 #### 5. Add the template to the list of templates in the CMS config.  
 See `src/app/templates/_cms-script.tmpl` and `src/cms/js/cms.js`.
 
+
+#### 6. Add a preview image of the template to `/src/app/templates/previews/`
+Give it the same name as your template, plus a .png extension. For example, if your template is  
+called `_image-gallery.tmpl`, the preview image should be called `_image-gallery.tmpl.png`
 ---
 
 ## Template Tips:
