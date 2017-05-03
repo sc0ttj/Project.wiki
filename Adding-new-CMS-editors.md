@@ -33,16 +33,27 @@ This file will load the interface through which users edit your template content
 
 Here is a very minimal example:
 ```javascript
-var self;
+var self; // register a persistent 'self' var 
 module.exports = {
-  // register a persistent 'self' var, then make charts load the editor when clicked
-  init:      function () { self = this; $(cms.config.chartSelector).on('click', this.loadUI); }, 
-  //  contents of our popup modal (the interface for editing the charts)
-  HTML:      '<div> ... </div>',
+  init: function () { 
+    // make self refer to this module
+    self = this; 
+    // make charts load the editor when clicked
+    $(cms.config.chartSelector).on('click', this.loadUI);
+  }, 
+  // contents of our popup modal (the interface for editing the charts)
+  HTML: '<div> ... </div>',
   // load the popup 'Chart Editor' modal
-  loadUI:    function () { cms.modal.create({title: 'Chart Editor', content: this.HTML}); },
+  loadUI: function () { 
+    cms.modal.create({
+      title: 'Chart Editor',
+      content: this.HTML
+    });
+  },
   // modal loaded, add event handlers
-  addEvents: function () { /* add event handlers for modal UI here */ },
+  addEvents: function () { 
+    /* add event handlers for modal UI here */
+  },
 };
 ```
 See `file_manager.js` for a really simple example of a CMS module, and also   
