@@ -1,4 +1,4 @@
-## Adding new CMS Editors for your templates
+## Intro
 
 The CMS will load various popup editors, depending on which elements are clicked.  
 Clicking images will load the **Image Editor**, clicking videos shows the **Video Editor** and so on.
@@ -9,6 +9,8 @@ However, other items like Google maps, `<canvas>`, `<svg>` are not yet editable 
 
 If you create a template that contains a new kind of editable item (map, chart, `<audio>`),  
 then you will need to tell the CMS how to make it editable.  
+
+## Adding new CMS Editors for your templates
 
 How you implement new CMS features is up to you, but it will likely involves the following steps:  
 
