@@ -14,6 +14,7 @@ The default article styles are in
 * The main article styles are in `src/app/css/app.scss`.  
 * This `app.scss` file includes the partials in the same dir, which  
 begin with _  and are combined into the final `app.css` at build time.
+* Many of the CSS partials are related to templates in `/src/app/templates/`
 
 ## The articles on page load
 
