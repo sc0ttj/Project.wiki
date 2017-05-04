@@ -25,14 +25,11 @@ CSS files in dynamically after page load.
 
 ## Support for non-JavaScript browsers
 
-You should remember that your users browser might not support JavaScript!  
-
-Design your styles to work without it - simple, vertical layouts work best.  
+* You should remember that your users browser might not support JavaScript!  
+* Design your styles to work without it - simple, vertical layouts work best.  
 Use basic HTML4, CSS2 and check the article in older, non JS browsers.
-
-After making sure non-JS browsers look OK, you can apply the JavaScript-only styles.  
-
-To apply CSS only on JavaScript enabled browsers, just wrap your styles in a `.js` class:
+* After making sure non-JS browsers look OK, you can apply the JavaScript-only styles.  
+* To apply CSS only on JavaScript enabled browsers, just wrap your styles in a `.js` class:
 ```scss
 .js {
   .my-js-only-styles { /* only applied if JavaScript is enabled */ }
