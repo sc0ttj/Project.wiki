@@ -90,13 +90,6 @@ Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `sr
 #### DONE :)  
 ---  
   
-## Also see 
-* Customising article JavaScript
-* Customising article styles
-* Adding new CMS editors
-
----
-
 ## Template Tips:
 
 * Templates should have one root element in each `.tmpl` file, meaning everything in `*.tmpl`  
@@ -119,3 +112,12 @@ But replace the stuff in square brackets with your actual data. Example:
   ```h1, h2, h3, h4, p, li, picture, img, video```
 
 * Any elements inside a container with the class `cms-editable-region` will be made editable as a group.
+
+---
+
+## Also see 
+* [Customising article JavaScript](https://github.com/sc0ttj/Project/wiki/Customising-article-JavaScript)
+* [Customising article styles](https://github.com/sc0ttj/Project/wiki/Customising-article-styles)
+* [Adding new CMS editors](https://github.com/sc0ttj/Project/wiki/Adding-new-CMS-editors)
+
+---
