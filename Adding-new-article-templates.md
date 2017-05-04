@@ -101,6 +101,12 @@ Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `sr
 
 * The root element should have a `data-name` attribute.
 
+* ALL `<source>` elements used in `<picture>`s and `<img>`s **must** use this syntax:
+```html
+<source data-name="[title for CMS editor UI]"  media="([your media query])" srcset="images/[path to image]">
+```
+(replace the stuff in square brackets with your actual data)
+
 * All `<source>` and `<img>` items inside `<picture>` elements should also have a `data-name` attribute. The CMS will show this as a title above the image, in its Image Editor.
 
 * By default, the CMS will make the following elements editable on page load:
