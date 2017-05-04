@@ -101,7 +101,7 @@ Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `sr
 
 * The root element should have a `data-name` attribute.
 
-* ALL `<source>` elements in `<picture>`, `<img>` and `<video>` elements **MUST** use this syntax:
+* ALL `<source>` elements in responsive image (`<picture>`) elements **MUST** use this syntax:
 ```html
 <source data-name="[title for CMS editor UI]" media="([your media query])" srcset="images/[path to image]">
 ```
