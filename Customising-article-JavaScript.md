@@ -8,14 +8,18 @@ module.exports = {
   // methods
 
   init:   function () { /* stuff */ },
+
   myFunc: function () { /* more stuff */ },
+  
   // ..etc
   
-  // template JS is after the funcs
+  // template JS is after the funcs..
+  
   template1: {
     init: function () {},
     // ..etc
   },
+
   template2: {
     init: function () {},
     // ..etc
