@@ -103,9 +103,12 @@ Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `sr
 
 * ALL `<source>` elements used in `<picture>`s and `<img>`s **must** use this syntax:
 ```html
-<source data-name="[title for CMS editor UI]"  media="([your media query])" srcset="images/[path to image]">
+<source data-name="[title for CMS editor UI]" media="([your media query])" srcset="images/[path to image]">
 ```
-(replace the stuff in square brackets with your actual data)
+But replace the stuff in square brackets with your actual data. Example:  
+```html
+<source data-name="Low res (1024x768)" media="(min-width: 1024px)" srcset="images/1024x768.png">
+```
 
 * All `<source>` and `<img>` items inside `<picture>` elements should also have a `data-name` attribute. The CMS will show this as a title above the image, in its Image Editor.
 
