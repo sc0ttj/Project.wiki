@@ -1,12 +1,28 @@
 Just edit `src/app/js/app.js`.
 
-It is a CommonJS file, with a single JavaScript object, where each property is a function:
+It is a CommonJS file, with a single JavaScript object:
 
 ```javascript
 module.exports = {
-  init: function () { /* stuff */ },
+
+  // methods
+
+  init:   function () { /* stuff */ },
   myFunc: function () { /* more stuff */ },
-  // add more funcs
+  // ..etc
+  
+  // template JS is after the funcs
+  template1: {
+    init: function () {},
+    // ..etc
+  },
+  template2: {
+    init: function () {},
+    // ..etc
+  },
+
+  // ..etc
+
 };
 ```
 If your article templates need JS, it goes in `app.js`.
