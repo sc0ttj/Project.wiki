@@ -28,7 +28,7 @@ CSS files in dynamically after page load.
 You should remember that your users browser might not support JavaScript!  
 
 Design your styles to work without it - simple, vertical layouts work best.  
-Use basic HTML4, CSS2 and the article check in older, non JS browsers.
+Use basic HTML4, CSS2 and check the article in older, non JS browsers.
 
 After making sure non-JS browsers look OK, you can apply the JavaScript-only styles.  
 
