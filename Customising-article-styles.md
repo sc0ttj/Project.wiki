@@ -35,3 +35,17 @@ the `.html5` class added to `<body>`, which enables additional styles.
   }
 }
 ```
+
+## Support for non-JavaScript browsers
+
+You should remember that your users browser might not support JavaScript!  
+Design your styles to work without it - simple, vertical layouts work best.
+
+After making sure non-JS browsers look OK, you can apply the JavaScript-only styles.  
+
+To apply CSS only on JavaScript enabled browsers, just wrap your styles in a `.js` class:
+```scss
+.js {
+  .my-js-only-styles { /* only applied if JavaScript is enabled */ }
+}
+```
