@@ -110,7 +110,7 @@ But replace the stuff in square brackets with your actual data. Example:
 <source data-name="Low res (1024x768)" media="(min-width: 1024px)" srcset="images/1024x768.png">
 ```
 
-* All `<source>` and `<img>` items inside `<picture>` elements should also have a `data-name` attribute. The CMS will show this as a title above the image, in its Image Editor.
+* All `<source>` and `<img>` items inside `<picture>` elements should have a `data-name` attribute. The CMS will show this as a title above the image, in its Image Editor.
 
 * By default, the CMS will make the following elements editable on page load:
   ```h1, h2, h3, h4, p, li, picture, img, video```
