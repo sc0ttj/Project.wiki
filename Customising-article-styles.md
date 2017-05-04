@@ -32,7 +32,7 @@ Use basic HTML4, CSS2 and check the article in older, non JS browsers.
 * To apply CSS only on JavaScript enabled browsers, just wrap your styles in a `.js` class:
 ```scss
 .js {
-  .my-js-only-styles { /* only applied if JavaScript is enabled */ }
+  .my-js-only-styles { /* only JavaScript enabled browsers get these styles */ }
 }
 ```
 
@@ -44,8 +44,8 @@ the `.html5` class added to `<body>`, which enables additional styles.
 (you basically wrap your CSS in a `.html5` class):
 ```scss
 .html5 {
-  .only-for-modern-browsers { 
-    /* do stuff */ 
+  .my-styles-for-modern-browsers { 
+    /* only modern browsers get these styles */ 
   }
 }
 ```
