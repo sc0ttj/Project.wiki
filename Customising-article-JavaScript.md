@@ -33,7 +33,7 @@ If your article templates need JS, it goes in `app.js`.
 
 The `app.js` file already contains these methods (and more):
 
-* `$` - a lightweight jQuery replacement
+* `$` - a lightweight jQuery replacement (called `chibiJS`)
 * `scrollMonitor` - enables easy management of page scrolling animations
 * `init()` - loaded on page load, use it to auto start your other methods
 * `cutsTheMustard()` - checks if the browser is modern (return true/false)
