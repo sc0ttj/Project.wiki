@@ -90,7 +90,10 @@ Add it to the lists of templates in `src/app/templates/_cms-script.tmpl` and `sr
 #### DONE :)  
 ---  
   
-## Also see 'Adding new CMS editors'  
+## Also see 
+* Customising article JavaScript
+* Customising article styles
+* Adding new CMS editors
 
 ---
 
