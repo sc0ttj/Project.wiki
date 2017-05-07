@@ -8,6 +8,7 @@ The article stylesheets are in
 
 * The vendor CSS uses Normalize.css, and then Skeleton.css on top.  
 * These provide the basic typography, spacing, and so on.
+* Try not to overwrite the styles in the vendor CSS from other files
 
 ### Article CSS
 
@@ -36,7 +37,7 @@ Use basic HTML4, CSS2 and check the article in older, non JS browsers.
 }
 ```
 
-## Enhanced styles for for modern browsers
+## Enhanced styles for modern browsers
 
 * If the users browser is a modern, decent one (IE9 and later) it will get  
 the `.html5` class added to `<body>`, which enables additional styles. 
