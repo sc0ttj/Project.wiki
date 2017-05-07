@@ -8,7 +8,8 @@ The article stylesheets are in
 
 * The vendor CSS uses Normalize.css, and then Skeleton.css on top.  
 * These provide the basic typography, spacing, and so on.
-* Try not to overwrite the styles in the vendor CSS from other files
+* Try not to overwrite the styles in the vendor CSS in other files,  
+you should update the vendor CSS as needed instead
 
 ### Article CSS
 
